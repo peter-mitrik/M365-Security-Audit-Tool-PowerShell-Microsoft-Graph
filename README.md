@@ -65,39 +65,3 @@ Install required modules:
 
 ```powershell
 Install-Module Microsoft.Graph -Scope CurrentUser
-Usage
-
-Run the script:
-
-.\M365-SecurityAudit.ps1 -OutputPath ".\Reports"
-Output
-
-The script generates:
-
-MFA_Status_<timestamp>.csv
-CA_Policies_<timestamp>.csv
-
-These reports provide:
-
-List of users and MFA status
-Overview of Conditional Access policies
-Example Use Case
-
-An administrator can run this tool to:
-
-Identify accounts without MFA
-Review Conditional Access configurations
-Support internal security audits
-Improve tenant security posture
-Key Benefits
-Improves visibility into identity security risks
-Reduces manual audit effort
-Supports compliance and audit readiness
-Enables faster remediation decisions
-Future Improvements
-Risky sign-in detection (Azure AD P2)
-Secure Score integration
-HTML dashboard reporting
-Email alerts
-Scheduled execution (Task Scheduler / Automation)
-Risk scoring for users
