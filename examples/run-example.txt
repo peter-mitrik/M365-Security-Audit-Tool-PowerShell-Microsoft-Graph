@@ -1,0 +1,15 @@
+# Run M365 Security Audit
+
+.\M365-SecurityAudit.ps1 -OutputPath ".\Reports"
+
+# Output:
+# - MFA_Status.csv
+# - CA_Policies.csv
+
+# Requirements:
+# - Microsoft Graph module installed
+# - Permissions:
+#   User.Read.All
+#   Directory.Read.All
+#   AuditLog.Read.All
+#   Policy.Read.All
